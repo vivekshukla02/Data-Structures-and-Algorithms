@@ -6,7 +6,7 @@ class Solution {
             if(bananas%speed!=0){sum++;}
             
         }
-        return (sum <= hours);
+        return (sum <= hours)
      }
      
 
