@@ -12,7 +12,7 @@ class Solution {
 
     public int minEatingSpeed(int[] piles, int hours) {
         long left =1;
-        long right = (long)1e9;
+        long right = (long)1e9
         while(left<=right){
             long mid = left+(right-left)/2;
             if(bananaCal(piles, hours, (int)mid)==true){
