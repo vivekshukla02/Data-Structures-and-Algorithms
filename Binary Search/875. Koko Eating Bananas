@@ -16,7 +16,7 @@ class Solution {
         while(left<=right){
             long mid = left+(right-left)/2;
             if(bananaCal(piles, hours, (int)mid)==true){
-                right=mid-1
+                right=mid-1;
             }
             else{
                 left = mid+1;
