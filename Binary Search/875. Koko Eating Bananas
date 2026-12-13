@@ -1,6 +1,6 @@
 class Solution {
      public boolean bananaCal(int[]piles , int hours, int speed){
-        long sum =0
+        long sum =0;
         for(long bananas:piles){
             sum+=bananas/speed;
             if(bananas%speed!=0){sum++;}
